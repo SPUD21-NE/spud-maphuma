@@ -4,6 +4,8 @@
 
 Welcome! I'm Spud Maphuma, a creative individual from Malawi interested in technology, gaming, music, visual design, cars and building ideas into meaningful projects.
 
+**Proud Top Fan of Scotts Maphuma. ❤️🔥**
+
 ## 🚘 Automotive
 
 Audi is my main automotive passion. I'm interested in Audi models across the range — from the RS performance line to the wider Audi lineup — including their design, engineering and technology.
