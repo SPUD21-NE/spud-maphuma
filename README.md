@@ -34,4 +34,5 @@ Exploring business ideas, innovation and opportunities to make a positive impact
 
 ---
 
-*Ideas into impact. Made with curiosity in Malawi.*
+*Ideas into impact. Made with curiosity in Malawi.*  
+**U'spud u'mingo.**
