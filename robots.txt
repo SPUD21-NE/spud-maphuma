@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spud21-ne.github.io/spud-maphuma/sitemap.xml
